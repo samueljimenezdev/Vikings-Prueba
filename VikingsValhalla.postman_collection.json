@@ -1,0 +1,250 @@
+{
+	"info": {
+		"_postman_id": "vikings-valhalla-api",
+		"name": "Vikings Valhalla API",
+		"description": "Colección para probar la API de gestión de vikingos del Valhalla",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Vikings",
+			"item": [
+				{
+					"name": "Get All Vikings",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/vikings",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings"
+							]
+						},
+						"description": "Obtiene todos los vikingos con su clasificación y puntaje calculado"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Viking by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/vikings/1",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings",
+								"1"
+							]
+						},
+						"description": "Obtiene un vikingo específico por su ID"
+					},
+					"response": []
+				},
+				{
+					"name": "Create Viking - Campeón del Valhalla",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Erik el Rojo\",\n  \"numeroBatallasGanadas\": 85,\n  \"aniosServicio\": 30,\n  \"sacrificiosADioses\": true,\n  \"hazañaEspecial\": true,\n  \"armaFavorita\": \"Hacha de guerra\",\n  \"nivelHonor\": 2,\n  \"causaMuerteGloriosa\": \"Liderando una carga final\",\n  \"categoriaDios\": 0\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/vikings",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings"
+							]
+						},
+						"description": "Crea un vikingo que clasificará como 'Campeón del Valhalla' (Guerreros de Thor)"
+					},
+					"response": []
+				},
+				{
+					"name": "Create Viking - Héroe Legendario",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Sigurd\",\n  \"numeroBatallasGanadas\": 50,\n  \"aniosServicio\": 15,\n  \"sacrificiosADioses\": true,\n  \"hazañaEspecial\": false,\n  \"armaFavorita\": \"Espada\",\n  \"nivelHonor\": 1,\n  \"causaMuerteGloriosa\": \"Enfrentando a un dragón\",\n  \"categoriaDios\": 1\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/vikings",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings"
+							]
+						},
+						"description": "Crea un vikingo que clasificará como 'Héroe Legendario' (Guerreros de Freyja)"
+					},
+					"response": []
+				},
+				{
+					"name": "Create Viking - Guerrero Valiente",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Gunnar\",\n  \"numeroBatallasGanadas\": 35,\n  \"aniosServicio\": 10,\n  \"sacrificiosADioses\": false,\n  \"hazañaEspecial\": false,\n  \"armaFavorita\": \"Lanza\",\n  \"nivelHonor\": 1,\n  \"causaMuerteGloriosa\": \"Defendiendo el hogar\",\n  \"categoriaDios\": 2\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/vikings",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings"
+							]
+						},
+						"description": "Crea un vikingo que clasificará como 'Guerrero Valiente' (Guerreros de Odín)"
+					},
+					"response": []
+				},
+				{
+					"name": "Create Viking - Veterano Valeroso",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Olaf\",\n  \"numeroBatallasGanadas\": 15,\n  \"aniosServicio\": 25,\n  \"sacrificiosADioses\": false,\n  \"hazañaEspecial\": false,\n  \"armaFavorita\": \"Martillo\",\n  \"nivelHonor\": 0,\n  \"causaMuerteGloriosa\": \"Por edad avanzada en batalla\",\n  \"categoriaDios\": 0\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/vikings",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings"
+							]
+						},
+						"description": "Crea un vikingo que clasificará como 'Veterano Valeroso'"
+					},
+					"response": []
+				},
+				{
+					"name": "Create Viking - Destino Desconocido",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Harald\",\n  \"numeroBatallasGanadas\": 5,\n  \"aniosServicio\": 3,\n  \"sacrificiosADioses\": false,\n  \"hazañaEspecial\": false,\n  \"armaFavorita\": \"Cuchillo\",\n  \"nivelHonor\": 0,\n  \"causaMuerteGloriosa\": \"Accidente en entrenamiento\",\n  \"categoriaDios\": 1\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/vikings",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings"
+							]
+						},
+						"description": "Crea un vikingo que clasificará como 'Destino Desconocido'"
+					},
+					"response": []
+				},
+				{
+					"name": "Update Viking",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nombre\": \"Ragnar Lothbrok (Actualizado)\",\n  \"numeroBatallasGanadas\": 100,\n  \"aniosServicio\": 28,\n  \"sacrificiosADioses\": true,\n  \"hazañaEspecial\": true,\n  \"armaFavorita\": \"Hacha legendaria\",\n  \"nivelHonor\": 2,\n  \"causaMuerteGloriosa\": \"Batalla épica final\",\n  \"categoriaDios\": 0\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/vikings/1",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings",
+								"1"
+							]
+						},
+						"description": "Actualiza un vikingo existente"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Viking",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/vikings/5",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"vikings",
+								"5"
+							]
+						},
+						"description": "Elimina un vikingo por su ID"
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5169",
+			"type": "string"
+		}
+	]
+}
